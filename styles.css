@@ -430,4 +430,15 @@ h1 {
     .contact {
         padding: 18px;
     }
+}nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
 }
