@@ -3,30 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects</title>
+    <title>My Projects</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-<nav>
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./projects.html" class="active">Projects</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+    </nav>
 
-<section class="page">
-    <h1>My Projects</h1>
+    <!-- Main section -->
+    <main class="projects-container">
 
-    <p>
-        I have created different projects while learning HTML and CSS.
-        My projects help me improve my web development skills and learn
-        how to create attractive and responsive websites.
-    </p>
-</section>
+        <div class="projects-header">
+            <span class="small-title">MY WORK</span>
+            <h1>My Projects</h1>
+
+            <p>
+                Here are some of the projects I have created while learning
+                HTML and CSS. Each project has helped me improve my
+                creativity and web development skills.
+            </p>
+        </div>
+
+        <!-- Project cards -->
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-number">01</div>
+
+                <h2>Portfolio Website</h2>
+
+                <p>
+                    A personal portfolio website created using HTML and CSS
+                    to showcase my skills, projects and information about me.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="./index.html" class="project-button">
+                    View Project →
+                </a>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-number">02</div>
+
+                <h2>Product Page</h2>
+
+                <p>
+                    A modern product page designed to display product
+                    information, prices and purchase options in a clean layout.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="./product.html" class="project-button">
+                    View Project →
+                </a>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-number">03</div>
+
+                <h2>Contact Page</h2>
+
+                <p>
+                    A responsive contact page with a clean form design,
+                    rounded cards, shadows and interactive buttons.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="./contact.html" class="project-button">
+                    View Project →
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Made by Moha</p>
+    </footer>
 
 </body>
 </html>
